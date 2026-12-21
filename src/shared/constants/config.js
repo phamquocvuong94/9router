@@ -101,19 +101,3 @@ export const CODEX_QUOTA_GUARD_CONFIG = {
   disabledReason: "codex_quota",        // marker separating auto- from user-disabled
   lastRunSettingsKey: "codexQuotaRecheckLastRun",
 };
-
-// Re-export from providers.js for backward compatibility
-export {
-  FREE_PROVIDERS,
-  OAUTH_PROVIDERS,
-  APIKEY_PROVIDERS,
-  WEB_COOKIE_PROVIDERS,
-  AI_PROVIDERS,
-  AUTH_METHODS,
-} from "./providers.js";
-
-// Re-export from models.js for backward compatibility
-export {
-  PROVIDER_MODELS,
-  AI_MODELS,
-} from "./models.js";
